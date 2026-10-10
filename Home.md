@@ -1,0 +1,15 @@
+# Welcome to the wiki, containing tutorials on how to install Nintendo Switch 1 emulators!
+
+> [!WARNING]
+> I want to clarify that in none of these there's piracy involved, nor my goal is to rob people's awesome projects like these. What I'm doing is solely providing an encyclopedia to guide you between different options to be able to play Switch games you already own on your PC, giving the choice for the best option on you! :D
+
+With that being said, here's all different tutorials I've made:
+
+## TUTORIALS WITHOUT NEXTENDO
+Nextendo is a new project that focuses on adding custom online servers connectivity, which is in continuous improvement day after day! Unfortunately, it's not available for every game yet, but it covers most main-stream ones (Splatoon 3, Super Smash Bros. Ultimate, Mario Kart 8 Deluxe...)
+
+Sometimes, people prefer to just play offline games, and for those cases, that's why I made this little section! Feel free to take a look!
+
+[How to install Ryujinx](LINK)
+
+[How to install Eden (or any Yuzu-Based Emulator)](LINK)
