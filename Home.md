@@ -1,5 +1,5 @@
 # Welcome to the wiki!
-
+This wiki contains tutorials I made for people to install a Nintendo Switch 1 emulator of their choice! I tried my best to make them as simple to understand and visually pleasant as possible!
 > [!WARNING]
 > I want to clarify that in none of these there's piracy involved, nor my goal is to rob people's awesome projects like these. What I'm doing is solely providing an encyclopedia to guide you between different options to be able to play Switch games you already own on your PC, giving the choice for the best option on you! :D
 
