@@ -17,4 +17,5 @@ Sometimes, people prefer to just play offline games, and for those cases, that's
 Nextendo is a new project that focuses on adding custom online servers connectivity, and not only it's compatible between Ryujinx and Citron, but it also unlocks compatibility with real, modded switches! It's in continuous improvement day after day! Unfortunately, it's not available for every game (yet) but it covers most main-stream ones (Splatoon 3, Super Smash Bros. Ultimate, Mario Kart 8 Deluxe...)
 
 [How to install Ryujinx](LINK)
+
 [How to install Citron](LINK)
