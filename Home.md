@@ -6,10 +6,15 @@ This wiki contains tutorials I made for people to install a Nintendo Switch 1 em
 With that being said, here's all different tutorials I've made:
 
 ## TUTORIALS WITHOUT NEXTENDO
-Nextendo is a new project that focuses on adding custom online servers connectivity, which is in continuous improvement day after day! Unfortunately, it's not available for every game yet, but it covers most main-stream ones (Splatoon 3, Super Smash Bros. Ultimate, Mario Kart 8 Deluxe...)
 
 Sometimes, people prefer to just play offline games, and for those cases, that's why I made this little section! Feel free to take a look!
 
 [How to install Ryujinx](LINK)
 
 [How to install Eden (or any Yuzu-Based Emulator)](LINK)
+
+## TUTORIALS WITH NEXTENDO
+Nextendo is a new project that focuses on adding custom online servers connectivity, and not only it's compatible between Ryujinx and Citron, but it also unlocks compatibility with real, modded switches! It's in continuous improvement day after day! Unfortunately, it's not available for every game (yet) but it covers most main-stream ones (Splatoon 3, Super Smash Bros. Ultimate, Mario Kart 8 Deluxe...)
+
+[How to install Ryujinx](LINK)
+[How to install Citron](LINK)
