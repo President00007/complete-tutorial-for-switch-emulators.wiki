@@ -11,7 +11,7 @@ Sometimes, people prefer to just play offline games, and for those cases, that's
 
 [How to install Ryujinx](LINK)
 
-[How to install Eden (or any Yuzu-Based Emulator)](LINK)
+[How to install Eden (or any Yuzu-Based Emulator)](https://github.com/President00007/complete-tutorial-for-switch-emulators/blob/main/README-EDEN.md)
 
 ## TUTORIALS WITH NEXTENDO
 Nextendo is a new project that focuses on adding custom online servers connectivity, and not only it's compatible between Ryujinx and Citron, but it also unlocks compatibility with real, modded switches! It's in continuous improvement day after day! Unfortunately, it's not available for every game (yet) but it covers most main-stream ones (Splatoon 3, Super Smash Bros. Ultimate, Mario Kart 8 Deluxe...)
